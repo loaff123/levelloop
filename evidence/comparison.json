@@ -1,0 +1,1203 @@
+[
+  {
+    "name": "river",
+    "blind": 32,
+    "ambiguous": 41,
+    "under1": 32,
+    "budgets": [
+      {
+        "budget": 0,
+        "pairs": 0,
+        "residual": {
+          "gain": 0
+        },
+        "longest": {
+          "gain": 0
+        },
+        "far": {
+          "gain": 0,
+          "m": 0
+        },
+        "gain": 0,
+        "choice": null
+      },
+      {
+        "budget": 1000,
+        "pairs": 27,
+        "residual": {
+          "id": "R004",
+          "m": 820,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R006",
+          "m": 960,
+          "gain": 0
+        },
+        "far": {
+          "from": "0066",
+          "to": "0068",
+          "m": 980,
+          "gain": 0
+        },
+        "gain": 1,
+        "choice": {
+          "from": "0019",
+          "to": "0020",
+          "m": 100,
+          "gain": 1,
+          "cover": [
+            "R070"
+          ],
+          "path": [
+            "0019",
+            "0020"
+          ],
+          "via": [
+            "R070"
+          ],
+          "expectedRiseMm": 2713.699999999997,
+          "gapSE": 0.44721359549995715
+        }
+      },
+      {
+        "budget": 3000,
+        "pairs": 114,
+        "residual": {
+          "id": "R002",
+          "m": 1510,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R071",
+          "m": 2860,
+          "gain": 1
+        },
+        "far": {
+          "from": "0027",
+          "to": "0032",
+          "m": 2990,
+          "gain": 2
+        },
+        "gain": 2,
+        "choice": {
+          "from": "0033",
+          "to": "0035",
+          "m": 2030,
+          "gain": 2,
+          "cover": [
+            "R020",
+            "R021"
+          ],
+          "path": [
+            "0033",
+            "0034",
+            "0035"
+          ],
+          "via": [
+            "R020",
+            "R021"
+          ],
+          "expectedRiseMm": 30595.800000000003,
+          "gapSE": 2.014944167960989
+        }
+      },
+      {
+        "budget": 6000,
+        "pairs": 246,
+        "residual": {
+          "id": "R002",
+          "m": 1510,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R071",
+          "m": 2860,
+          "gain": 1
+        },
+        "far": {
+          "from": "0048",
+          "to": "0061",
+          "m": 6000,
+          "gain": 4
+        },
+        "gain": 5,
+        "choice": {
+          "from": "0044",
+          "to": "0053",
+          "m": 5760,
+          "gain": 5,
+          "cover": [
+            "R027",
+            "R028",
+            "R029",
+            "R030",
+            "R031"
+          ],
+          "path": [
+            "0044",
+            "0045",
+            "0046",
+            "0049",
+            "0052",
+            "0053"
+          ],
+          "via": [
+            "R027",
+            "R028",
+            "R029",
+            "R030",
+            "R031"
+          ],
+          "expectedRiseMm": 13770.599999999991,
+          "gapSE": 3.3941125496954276
+        }
+      },
+      {
+        "budget": 12000,
+        "pairs": 515,
+        "residual": {
+          "id": "R002",
+          "m": 1510,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R071",
+          "m": 2860,
+          "gain": 1
+        },
+        "far": {
+          "from": "0050",
+          "to": "0068",
+          "m": 12000,
+          "gain": 5
+        },
+        "gain": 9,
+        "choice": {
+          "from": "0041",
+          "to": "0057",
+          "m": 11650,
+          "gain": 9,
+          "cover": [
+            "R025",
+            "R026",
+            "R027",
+            "R028",
+            "R029",
+            "R030",
+            "R031",
+            "R032",
+            "R041"
+          ],
+          "path": [
+            "0041",
+            "0043",
+            "0044",
+            "0045",
+            "0046",
+            "0049",
+            "0052",
+            "0053",
+            "0056",
+            "0057"
+          ],
+          "via": [
+            "R025",
+            "R026",
+            "R027",
+            "R028",
+            "R029",
+            "R030",
+            "R031",
+            "R032",
+            "R041"
+          ],
+          "expectedRiseMm": 17479.79999999999,
+          "gapSE": 4.8270073544588685
+        }
+      }
+    ],
+    "injections": [
+      {
+        "id": "R001",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R002",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.70358,
+        "changedResidualMm": 8.16482
+      },
+      {
+        "id": "R003",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.29642,
+        "changedResidualMm": 4.0013
+      },
+      {
+        "id": "R004",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 18.32248,
+        "changedResidualMm": 4.43388
+      },
+      {
+        "id": "R005",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.56545,
+        "changedResidualMm": 13.18063
+      },
+      {
+        "id": "R006",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.43455,
+        "changedResidualMm": 13.31937
+      },
+      {
+        "id": "R007",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R008",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R009",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R010",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R011",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R012",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R013",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R014",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R015",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R016",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R017",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R018",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R019",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R020",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R021",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R022",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R023",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R024",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R025",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R026",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R027",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R028",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R029",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R030",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R031",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R032",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R033",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 11
+      },
+      {
+        "id": "R034",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 15.55
+      },
+      {
+        "id": "R035",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 15.55
+      },
+      {
+        "id": "R036",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 11
+      },
+      {
+        "id": "R037",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.56039,
+        "changedResidualMm": 12.0913
+      },
+      {
+        "id": "R038",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.43961,
+        "changedResidualMm": 12.2087
+      },
+      {
+        "id": "R039",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 11.85
+      },
+      {
+        "id": "R040",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 11.85
+      },
+      {
+        "id": "R041",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R042",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.31061,
+        "changedResidualMm": 14.16136
+      },
+      {
+        "id": "R043",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.68939,
+        "changedResidualMm": 13.73864
+      },
+      {
+        "id": "R044",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 13.09524,
+        "changedResidualMm": 11.47619
+      },
+      {
+        "id": "R045",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 11.90476,
+        "changedResidualMm": 12.62381
+      },
+      {
+        "id": "R046",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.85
+      },
+      {
+        "id": "R047",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.85
+      },
+      {
+        "id": "R048",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.6087,
+        "changedResidualMm": 10.50783
+      },
+      {
+        "id": "R049",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.3913,
+        "changedResidualMm": 10.69217
+      },
+      {
+        "id": "R050",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.53776,
+        "changedResidualMm": 10.41843
+      },
+      {
+        "id": "R051",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.4105,
+        "changedResidualMm": 14.10024
+      },
+      {
+        "id": "R052",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5895,
+        "changedResidualMm": 13.89976
+      },
+      {
+        "id": "R053",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.46224,
+        "changedResidualMm": 10.48157
+      },
+      {
+        "id": "R054",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5523,
+        "changedResidualMm": 13.79205
+      },
+      {
+        "id": "R055",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 13.06818,
+        "changedResidualMm": 11.64545
+      },
+      {
+        "id": "R056",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.60997,
+        "changedResidualMm": 11.79531
+      },
+      {
+        "id": "R057",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13.3
+      },
+      {
+        "id": "R058",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.32877,
+        "changedResidualMm": 12.06301
+      },
+      {
+        "id": "R059",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13.2
+      },
+      {
+        "id": "R060",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.5
+      },
+      {
+        "id": "R061",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 11.1
+      },
+      {
+        "id": "R062",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 11.1
+      },
+      {
+        "id": "R063",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.5
+      },
+      {
+        "id": "R064",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13.2
+      },
+      {
+        "id": "R065",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.67123,
+        "changedResidualMm": 11.73699
+      },
+      {
+        "id": "R066",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13.3
+      },
+      {
+        "id": "R067",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.39003,
+        "changedResidualMm": 12.00469
+      },
+      {
+        "id": "R068",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 11.93182,
+        "changedResidualMm": 12.75455
+      },
+      {
+        "id": "R069",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.4477,
+        "changedResidualMm": 13.90795
+      },
+      {
+        "id": "R070",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R071",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R072",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      },
+      {
+        "id": "R073",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      }
+    ]
+  },
+  {
+    "name": "keys",
+    "blind": 1,
+    "ambiguous": 40,
+    "under1": 1,
+    "budgets": [
+      {
+        "budget": 0,
+        "pairs": 0,
+        "residual": {
+          "gain": 0
+        },
+        "longest": {
+          "gain": 0
+        },
+        "far": {
+          "gain": 0,
+          "m": 0
+        },
+        "gain": 0,
+        "choice": null
+      },
+      {
+        "budget": 1000,
+        "pairs": 74,
+        "residual": {
+          "id": "R039",
+          "m": 280,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R041",
+          "m": 1000,
+          "gain": 1
+        },
+        "far": {
+          "from": "2183",
+          "to": "2186",
+          "m": 1000,
+          "gain": 0
+        },
+        "gain": 1,
+        "choice": {
+          "from": "2188",
+          "to": "2435",
+          "m": 1000,
+          "gain": 1,
+          "cover": [
+            "R041"
+          ],
+          "path": [
+            "2188",
+            "2435"
+          ],
+          "via": [
+            "R041"
+          ],
+          "expectedRiseMm": -1973.4500000000003,
+          "gapSE": 1.414213562373095
+        }
+      },
+      {
+        "budget": 3000,
+        "pairs": 187,
+        "residual": {
+          "id": "R039",
+          "m": 280,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R041",
+          "m": 1000,
+          "gain": 1
+        },
+        "far": {
+          "from": "2178",
+          "to": "2188",
+          "m": 2940,
+          "gain": 0
+        },
+        "gain": 1,
+        "choice": {
+          "from": "2188",
+          "to": "2435",
+          "m": 1000,
+          "gain": 1,
+          "cover": [
+            "R041"
+          ],
+          "path": [
+            "2188",
+            "2435"
+          ],
+          "via": [
+            "R041"
+          ],
+          "expectedRiseMm": -1973.4500000000003,
+          "gapSE": 1.414213562373095
+        }
+      },
+      {
+        "budget": 6000,
+        "pairs": 231,
+        "residual": {
+          "id": "R039",
+          "m": 280,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R041",
+          "m": 1000,
+          "gain": 1
+        },
+        "far": {
+          "from": "1973",
+          "to": "2435",
+          "m": 4270,
+          "gain": 1
+        },
+        "gain": 1,
+        "choice": {
+          "from": "2188",
+          "to": "2435",
+          "m": 1000,
+          "gain": 1,
+          "cover": [
+            "R041"
+          ],
+          "path": [
+            "2188",
+            "2435"
+          ],
+          "via": [
+            "R041"
+          ],
+          "expectedRiseMm": -1973.4500000000003,
+          "gapSE": 1.414213562373095
+        }
+      },
+      {
+        "budget": 12000,
+        "pairs": 231,
+        "residual": {
+          "id": "R039",
+          "m": 280,
+          "gain": 0
+        },
+        "longest": {
+          "id": "R041",
+          "m": 1000,
+          "gain": 1
+        },
+        "far": {
+          "from": "1973",
+          "to": "2435",
+          "m": 4270,
+          "gain": 1
+        },
+        "gain": 1,
+        "choice": {
+          "from": "2188",
+          "to": "2435",
+          "m": 1000,
+          "gain": 1,
+          "cover": [
+            "R041"
+          ],
+          "path": [
+            "2188",
+            "2435"
+          ],
+          "via": [
+            "R041"
+          ],
+          "expectedRiseMm": -1973.4500000000003,
+          "gapSE": 1.414213562373095
+        }
+      }
+    ],
+    "injections": [
+      {
+        "id": "R001",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.5
+      },
+      {
+        "id": "R002",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.5
+      },
+      {
+        "id": "R003",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.25
+      },
+      {
+        "id": "R004",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.6
+      },
+      {
+        "id": "R005",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.6
+      },
+      {
+        "id": "R006",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.625
+      },
+      {
+        "id": "R007",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.625
+      },
+      {
+        "id": "R008",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.275
+      },
+      {
+        "id": "R009",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.275
+      },
+      {
+        "id": "R010",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.25
+      },
+      {
+        "id": "R011",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.65
+      },
+      {
+        "id": "R012",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.65
+      },
+      {
+        "id": "R013",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.59843,
+        "changedResidualMm": 12.27756
+      },
+      {
+        "id": "R014",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.225
+      },
+      {
+        "id": "R015",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.225
+      },
+      {
+        "id": "R016",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.35
+      },
+      {
+        "id": "R017",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.35
+      },
+      {
+        "id": "R018",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13.675
+      },
+      {
+        "id": "R019",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.225
+      },
+      {
+        "id": "R020",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.225
+      },
+      {
+        "id": "R021",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.35955,
+        "changedResidualMm": 11.85674
+      },
+      {
+        "id": "R022",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.25
+      },
+      {
+        "id": "R023",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13
+      },
+      {
+        "id": "R024",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13
+      },
+      {
+        "id": "R025",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.3
+      },
+      {
+        "id": "R026",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.3
+      },
+      {
+        "id": "R027",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 13.34746,
+        "changedResidualMm": 11.67585
+      },
+      {
+        "id": "R028",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.375
+      },
+      {
+        "id": "R029",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.375
+      },
+      {
+        "id": "R030",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.85
+      },
+      {
+        "id": "R031",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.45
+      },
+      {
+        "id": "R032",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.45
+      },
+      {
+        "id": "R033",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.775
+      },
+      {
+        "id": "R034",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.775
+      },
+      {
+        "id": "R035",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.85
+      },
+      {
+        "id": "R036",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 11.65254,
+        "changedResidualMm": 13.37415
+      },
+      {
+        "id": "R037",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 12.25
+      },
+      {
+        "id": "R038",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.64045,
+        "changedResidualMm": 11.59326
+      },
+      {
+        "id": "R039",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.5,
+        "changedResidualMm": 13.675
+      },
+      {
+        "id": "R040",
+        "blind": false,
+        "passUnder1": false,
+        "maxShiftMm": 12.40157,
+        "changedResidualMm": 12.47244
+      },
+      {
+        "id": "R041",
+        "blind": true,
+        "passUnder1": true,
+        "maxShiftMm": 25,
+        "changedResidualMm": 0
+      }
+    ]
+  }
+]

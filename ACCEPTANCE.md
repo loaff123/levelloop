@@ -1,0 +1,9 @@
+# Verification plan before adjustment
+
+Scope is a connected local levelling multigraph. Assume independent observations with variance proportional to route length, one reference station and one potential new endpoint-only observation. No claim of official heights or proof of an individual blunder.
+
+1. Preserve every row in NOAA NGS L18355 and L24718/51, validating source digests, measurement units, flags and conversions. Use 6 km and 1 km budgets respectively. Compare against repeating the largest absolute residual or longest individual line that fits and a naive pass for absolute residual below 1 mm. Include 0, 1, 3, 6 and 12 km budgets and disclose ties.
+2. Fit relative heights, standard errors, signed residuals, omitted predictions and graph bridges. Independent NumPy refits on both real networks and at least 200 seeded small networks must agree within 0.0001 mm, with exact agreement on blind edges and optimal tie selection. Check independent enumeration of all endpoint pairs. No rounded values in selection.
+3. Inject +25 mm into every public row individually. Flag every structural blind spot even if its fitted residual stays zero. Show failure cases of numerical rules. Add corrupted-input, result-tampering and disconnected, parallel, reversed and near-limit tests. Fail if any invalid example passes or the design cannot strictly improve coverage on at least one real case.
+4. On a single logical CPU, run five trials of a connected 180-station, 500-observation case. Require full analysis median below 2 seconds, process RSS below 256 MiB. Keep baseline and design timing separate. Use ordinary offline hardware.
+5. CLI, offline samples and bilingual Pages must agree. Test real subpath, refresh, imports, keyboard, downloads, English and Chinese, phone and desktop sizes, console and resource integrity. Independently review product and code, rerun from fresh extraction, audit rights and history. Treat deployment separately.

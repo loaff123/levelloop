@@ -1,0 +1,48 @@
+{
+  "reference": "0004",
+  "stations": 54,
+  "observations": 73,
+  "dof": 20,
+  "blind": 32,
+  "unique": 0,
+  "ambiguous": 41,
+  "highestAbsoluteZ": 4.794133222497249,
+  "tiedRows": [
+    "R002",
+    "R003",
+    "R004"
+  ],
+  "budget": 6000,
+  "pairs": 246,
+  "choice": {
+    "from": "0044",
+    "to": "0053",
+    "m": 5760,
+    "gain": 5,
+    "cover": [
+      "R027",
+      "R028",
+      "R029",
+      "R030",
+      "R031"
+    ],
+    "path": [
+      "0044",
+      "0045",
+      "0046",
+      "0049",
+      "0052",
+      "0053"
+    ],
+    "via": [
+      "R027",
+      "R028",
+      "R029",
+      "R030",
+      "R031"
+    ],
+    "expectedRiseMm": 13770.599999999991,
+    "gapSE": 3.3941125496954276
+  },
+  "remainingBlind": 27
+}

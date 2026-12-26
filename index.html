@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src data:; object-src 'none'; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="data:,">
+<title>LevelLoop · Survey loop planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap row"><div class="brand"><svg width="39" height="39" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#174d46"/><path d="M6 27L16 13H30L20 27Z" stroke="#e6fdad" stroke-width="3"/><circle cx="16" cy="13" r="4" fill="white"/><circle cx="20" cy="27" r="4" fill="white"/></svg>LevelLoop</div>
+<div class="row"><span class="local" data-zh="在浏览器内计算">Runs in your browser</span><button id="lang" lang="zh-CN">简体中文</button></div></div></header>
+<main class="wrap">
+<div class="intro row">
+<div><h1 data-zh="水准测量复核规划">Survey loop planner</h1><p data-zh="识别不能独立复核的高差，规划一次能检查最多盲段的补测。">Find height differences with no independent check. Plan one extra run to cover the most gaps.</p></div>
+<div class="row actions"><select id="sample" aria-label="Survey / 测量网"><option value="river" data-zh="NGS · L18355">NGS · L18355</option><option value="keys" data-zh="NGS · L24718/51">NGS · L24718/51</option><option id="custom" value="custom" disabled hidden data-zh="导入的数据">Imported data</option></select>
+<input type="file" accept=".csv" id="file" hidden><button id="import" data-zh="导入 CSV">Import CSV</button></div>
+</div>
+<details><summary data-zh="数据格式和模型假设">File format and assumptions</summary>
+<p data-zh="用 UTF-8 CSV，表头为 id,from,to,mm,m。每行是唯一观测编号、起点、终点、有符号高差（终点减起点，毫米）和正整数路线长度（米）。测量网须连通，最多 200 站、600 行、120 kB。高差绝对值最多 1,000,000 mm，至多三位小数。长度为 1 至 100,000 m。编号限字母、数字、下划线和连字符，首位为字母或数字，最长 20 字符。">Use UTF-8 CSV with the header id,from,to,mm,m. Each row has a unique observation ID, two station IDs, signed rise in mm (to minus from) and positive whole metres walked. One connected network, up to 200 stations and 600 rows and 120 kB. Absolute rise up to 1,000,000 mm with up to three decimals. Length from 1 to 100,000 m. Use 1–20 ASCII letters, digits, underscores or hyphens in IDs, starting with a letter or digit.</p>
+<p data-zh="只在本机处理。按编号排序的首站为零点，假设各观测独立，标准差为 1 mm × √公里数。补测只新增一条端点高差，预算为单程，沿现有测段取最短路。同等覆盖下先选更短路线，再按端点编号选。">Files stay local. The first station by ID is fixed at zero. Independent observations have assumed standard deviation 1 mm × √km. The proposed observation measures only the two endpoints, following the shortest existing route one way. Ties prefer shorter distance, then station IDs.</p>
+<a href="examples/river.csv" download data-zh="下载示例 CSV">Download example CSV</a></details>
+<div role="alert" id="error" hidden></div>
+<div id="work" hidden>
+<div id="dataset"></div>
+<div class="layout">
+<section class="plot">
+<div class="row"><h2 data-zh="建议补测路线">Proposed survey run</h2><button id="route" data-zh="路线 CSV ↓">Route CSV ↓</button></div>
+<div class="row routeLine"><strong id="ends"></strong><span id="length"></span></div>
+<p id="plotNote"></p>
+<div id="chart" role="img"></div>
+<div class="row"><span id="scale"></span><span data-zh="累计距离 · km">Distance · km</span></div>
+<div class="steps" id="path" aria-label="Inspect segment / 查看测段"></div>
+<p id="precision"></p>
+</section>
+<section class="box plan">
+<h2 data-zh="单程里程预算">One-way budget</h2>
+<label class="field"><input id="budget" type="number" min="0" max="20000000" step="1" value="6000" required aria-label="Budget in metres / 米数"><span data-zh="米">metres</span></label>
+<div class="presets"><button data-m="1000">1 km</button><button data-m="3000">3 km</button><button data-m="6000">6 km</button><button data-m="12000">12 km</button></div>
+<div class="impact" role="status"><div data-zh="可新增复核的观测">Newly checkable observations</div><strong id="gain"></strong><div id="bar"></div><p id="unseen"></p></div>
+<p id="limit"></p><p id="checkSize"></p>
+</section>
+</div>
+<div class="row lower"><h2 data-zh="逐条检查">Observation audit</h2>
+<div class="row"><button id="audit" data-zh="观测 CSV ↓">Audit CSV ↓</button><button id="stations" data-zh="站点 CSV ↓">Stations CSV ↓</button></div></div>
+<div class="layout">
+<section class="box list">
+<div class="row filters">
+<select id="filter" aria-label="Filter / 筛选"><option value="all" data-zh="全部观测">All observations</option><option value="blind" data-zh="无法复核">Blind spots</option><option value="shared" data-zh="多解">Ambiguous</option><option value="single" data-zh="可区分">Distinct</option><option value="covered" data-zh="拟补测">Proposed checks</option></select>
+<input id="search" type="search" maxlength="20" aria-label="Find station or row / 查找站点或观测" placeholder="Station or row">
+</div>
+<div class="head"><span>ID</span><span data-zh="测段">Section</span><span data-zh="残差 mm">Residual mm</span><span data-zh="删行差 mm">Omit gap mm</span></div>
+<div id="rows" role="group" aria-label="Select observation / 选择观测"></div>
+</section>
+<section class="box probe">
+<div class="row"><h2 id="record"></h2><span id="state"></span></div>
+<div id="detail" aria-live="polite"></div>
+<button id="simulate" aria-pressed="false" data-zh="模拟增加 25 mm">Simulate +25 mm</button>
+<div id="result" role="status"></div><div id="affected"></div>
+</section></div>
+<p class="guide" data-zh="用上下方向键选择记录。残差是观测值减平差值。删行差是删去该条后，观测值与其余测量网预测值的差。盲段的残差为零也不能证明正确。模拟不改变输入或导出。">Use the up and down arrows to move between rows. Residual is observed minus fitted rise. Omit gap compares a reading with a prediction from all the other rows. A zero residual on a blind spot gives no evidence of accuracy. Simulation leaves inputs and exports unchanged.</p>
+</div>
+<footer><p data-zh="仅供测量网复核与教学。示例为历史观测，补测与误差注入均为模拟。未校正系统误差，不能用于确定正式高程或指导现场通行。">For network review and teaching. The examples are historical observations. Proposed runs and error injections are simulated. No systematic corrections, official heights or field access guidance.</p>
+<p><span data-zh="数据源为 NOAA 国家大地测量局。摘取高差和里程并换算单位。">Data adapted from NOAA National Geodetic Survey. Differences and lengths extracted and converted.</span> <a href="https://ngs.noaa.gov/datasheets/leveling-projects/index.html">NGS</a> · <a href="https://github.com/loaff123/levelloop" data-zh="源码与验证">Source &amp; tests</a></p></footer>
+</main><script type="module" src="app.mjs"></script>
+</body></html>
