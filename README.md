@@ -1,5 +1,7 @@
 # LevelLoop
 
+[Try the survey planner](https://loaff123.github.io/levelloop/) · [在线体验](https://loaff123.github.io/levelloop/)
+
 Change a rise by 25 mm in a historical Kentucky survey and twelve station heights can move by 25 mm while **every residual stays the same**. LevelLoop finds readings that have no independent check and plans a single extra run to close as many of those gaps as a distance budget permits.
 
 [简体中文](#简体中文) · [Methods and results](REPORT.md) · [Acceptance criteria](ACCEPTANCE.md)
